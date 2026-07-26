@@ -1,0 +1,306 @@
+*{
+    box-sizing: border-box;
+}
+
+h1{
+    font-size: 64px; 
+}
+h2{ 
+    font-size: 36px;
+}
+h3{ 
+    font-size: 25px ;
+}
+
+p{
+    font-size: 16px;
+}
+
+ul{
+    list-style: none;
+}
+
+li{
+    font-size: 14px;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #f6fafa;
+}
+
+button{
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: 2px solid rgba(0, 0, 0, 0.5);
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5) ;
+    color: white;
+    background-color: #2e6290;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+button:hover{
+    transform: scale(1.2);
+    background-color: #6d97b6;
+    cursor: pointer;
+}
+
+.container{
+    max-width: 1400px;
+    margin: auto;
+}
+
+header{
+    background-color:#86a2bc;
+}
+
+header .logo{
+    margin: 0;
+    padding: 25px 30px;
+}
+
+header .container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+header nav{
+    display: flex;
+    flex-direction: row;
+    text-align: left;
+    padding-bottom: 0;
+    margin-left: 40px;
+}
+
+header a{
+    padding: 5px 12px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #1d5f99;
+}
+
+header a:hover{
+    color: #add6e4;
+}
+
+#banner{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    height: 90vh;
+    color: white;
+    background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0 , 0, 0.5)),url('Image/Banner.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+.color-parrafos-azul{ 
+    color: #1d6099;
+    font-weight: bold;
+}
+.color-vida{color: #acd4df;}
+
+#biovida{
+    background-color: #f6fafa;
+}
+
+#biovida .container{
+    display: flex;
+    text-align: center;
+    padding: 200px 12px;
+    text-align: center;
+    justify-content: center;
+}
+
+.biovida-flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.biovida-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    text-align: left;
+}
+
+.biovida-text h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: left;
+    color: #1d6099;
+}
+
+#proveedores{
+    background-color: #86a2bc;
+    color: #f6fafa;
+    text-align: center;
+}
+
+#proveedores .container{
+    padding: 150px 12px;
+}
+
+#proveedores h2{
+    margin-top: 0;
+    font-size: 52px;
+}
+
+
+
+#proveedores .prov:first-child {
+    background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0 , 0, 0.5)),url('Image/drogueriaSA.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+#proveedores .prov:first-child h3 {
+    text-align: center;
+    color: #fff;
+    font-size: 2.5em;
+    margin: 0;
+    padding-top: 30px;
+}
+
+.prov:nth-child(2){
+    background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0 , 0, 0.5)),url('Image/shalom.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    overflow: hidden; 
+}
+
+#proveedores .prov:nth-child(2) h3 {
+    text-align: center;
+    color: #fff;
+    font-size: 2.5em;
+    margin: 0;
+    padding-top: 30px;
+}
+
+.prov:nth-child(3){
+    background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0 , 0, 0.5)),url('Image/bayer.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+#proveedores .prov:nth-child(3) h3 {
+    text-align: center;
+    color: #fff;
+    font-size: 2.5em;
+    margin: 0;
+    padding-top: 30px;
+}
+
+#proveedores .prvdrs {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        align-items: center;
+    }
+    header nav {
+        flex-direction: column;
+        text-align: center;
+        margin-left: 0;
+        padding-bottom: 20px;
+    }
+}
+
+#prioridades{
+    background-color: #f6fafa;
+    color: #1d6099;
+    padding: 50px 12px;
+    text-align: center;
+}
+
+#prioridades ul{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+#prioridades li{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left;
+    width: 100%;
+    max-width: 600px;
+}
+
+#productos{
+    background-color: #86a2bc;
+    padding: 50px 12px;
+    text-align: center;
+    border-bottom: 3px solid #f6fafa;
+}
+
+#productos .container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#productos h2{
+    color: #f6fafa;
+    margin-top: 0;
+}
+
+#footer .container{
+    background-color: #86a2bc;
+    padding: 20px 12px;
+    text-align: center;
+}
+
+footer {
+    background-color: #86a2bc;
+    color: #f6fafa;
+}
+
+footer .container {
+    background-color: #86a2bc;
+    padding: 20px 12px;
+    text-align: right;
+}
+
+
